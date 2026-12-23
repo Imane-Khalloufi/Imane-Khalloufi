@@ -1,0 +1,52 @@
+# Imane Khalloufi
+
+**Élève ingénieure en électronique à l'ENSEEIHT, en 2e année (M1), à Toulouse**
+
+Systèmes embarqués • Traitement du signal • Radiofréquences
+
+J'aime suivre un projet du calcul jusqu'à la mesure : simuler, programmer, puis vérifier que le résultat correspond à la théorie.
+
+> **Je recherche un stage de 3 mois, du 1er juin au 22 septembre 2027.**<br>
+> Me contacter : [imane.khalloufi.pro@gmail.com](mailto:imane.khalloufi.pro@gmail.com) • [LinkedIn](https://www.linkedin.com/in/imane-khalloufi-908a1b304/) • [Portfolio](https://imanekhalloufi11.wixsite.com/imane)
+
+## Ce que je fais
+
+- **Radiofréquences** : stage de recherche chez ANYFIELDS et au laboratoire LAPLACE (06/2026 - 07/2026). J'ai simulé un polariseur sous Ansys HFSS, fabriqué un prototype, puis traité les mesures en Python : réjection d'au moins 13 dB, soit un facteur 20 en puissance.
+- **Systèmes embarqués** : contrôle d'accès par badge RFID sur microcontrôleur PIC18, en C, et mesure de fréquence pour un capteur optique sur FPGA Artix-7, en équipe (projets en cours).
+- **Électronique analogique** : transmission d'un son par infrarouge, en binôme, du dimensionnement sous PSpice à la carte soudée et mesurée à l'oscilloscope.
+- **Projet personnel** : réseau de 16 antennes à 2,45 GHz et calibration par intelligence artificielle, en binôme (en cours).
+
+## Projets à découvrir ici
+
+### [Simulateur de circuits en C++](https://github.com/Imane-Khalloufi/simulateur-circuits-cpp)
+
+Réponse de quatre circuits (RC, RLC, détecteur de crête) à cinq types de sources, en programmation orientée objet. Un nouveau circuit s'ajoute par une classe, sans modifier le reste du programme.
+
+<img src="images/simulateur_circuits.png" alt="Réponse des quatre circuits à un créneau" width="600">
+
+### [Analyse et filtrage d'un signal réel sous MATLAB](https://github.com/Imane-Khalloufi/Traitement_de_signal)
+
+Recherche des fréquences principales d'un ventilateur, puis filtre numérique qui atténue sa raie à 50 Hz de 67 dB. Réalisé en binôme.
+
+<img src="images/filtrage_ventilateur.png" alt="Signal du ventilateur avant et après filtrage" width="600">
+
+### Autres projets
+
+| Projet | Langage | Contenu |
+|---|---|---|
+| [Chaîne d'émission MF-TDMA](https://github.com/Imane-Khalloufi/mini-projet-telecom) | MATLAB | Deux utilisateurs, en QPSK et 8-PSK, dans une même trame de liaison satellite |
+| [Snake 2000](https://github.com/Imane-Khalloufi/Projet_Snake_C) | C | Jeu en console avec menu, options et sauvegarde des scores, en binôme |
+| [Mathématiques numériques](https://github.com/Imane-Khalloufi/math_problem_solving_python) | Python | Méthode d'Euler, suites et intégrales, scripts de classe préparatoire |
+
+## Outils
+
+| Domaine | Outils |
+|---|---|
+| Programmation | C, C++, Python, MATLAB, VHDL, Bash, Git |
+| Conception et simulation | PSpice, Ansys HFSS, ADS, Simulink, Vivado, SolidWorks |
+| Mesure et prototypage | Oscilloscope, Arduino, soudure, câblage sur maquette |
+
+## Engagements
+
+- **7Robot**, club de robotique de l'ENSEEIHT : conception du bras du robot sous SolidWorks pour la Coupe de France de robotique 2026 (huitièmes de finale), et responsable communication.
+- **Tolosat**, satellite étudiant : simulation de l'antenne Iridium sous Ansys HFSS, dans l'équipe Avionics et RF.
