@@ -12,7 +12,7 @@ J'aime suivre un projet du calcul jusqu'à la mesure : simuler, programmer, puis
 ## Ce que je fais
 
 - **Radiofréquences** : stage de recherche chez ANYFIELDS et au laboratoire LAPLACE (06/2026 - 07/2026). J'ai simulé un polariseur sous Ansys HFSS, fabriqué un prototype, puis traité les mesures en Python : réjection d'au moins 13 dB, soit un facteur 20 en puissance.
-- **Systèmes embarqués** : contrôle d'accès par badge RFID sur microcontrôleur PIC18, en C, et mesure de fréquence pour un capteur optique sur FPGA Artix-7, en équipe (projets en cours).
+- **Systèmes embarqués** : robot programmé en C sur processeur Nios II, en binôme. En cours : contrôle d'accès par badge RFID sur microcontrôleur PIC18, en C, et mesure de fréquence pour un capteur optique sur FPGA Artix-7, en équipe.
 - **Électronique analogique** : transmission d'un son par infrarouge, en binôme, du dimensionnement sous PSpice à la carte soudée et mesurée à l'oscilloscope.
 - **Projet personnel** : réseau de 16 antennes à 2,45 GHz et calibration par intelligence artificielle, en binôme (en cours).
 
@@ -23,6 +23,12 @@ J'aime suivre un projet du calcul jusqu'à la mesure : simuler, programmer, puis
 Réponse de quatre circuits (RC, RLC, détecteur de crête) à cinq types de sources, en programmation orientée objet. Un nouveau circuit s'ajoute par une classe, sans modifier le reste du programme.
 
 <img src="images/simulateur_circuits.png" alt="Réponse des quatre circuits à un créneau" width="600">
+
+### [Robot Bob, piloté en C sur processeur Nios II](https://github.com/Imane-Khalloufi/robot-bob-nios2)
+
+Un robot à quatre roues, conduit au joystick ou capable de suivre seul une ligne au sol. Accès direct aux registres des moteurs et des capteurs, sur une carte FPGA DE1-SoC. Réalisé en binôme.
+
+<img src="images/robot_bob_carte.jpg" alt="Test des afficheurs sur la carte DE1-SoC" width="420">
 
 ### [Analyse et filtrage d'un signal réel sous MATLAB](https://github.com/Imane-Khalloufi/Traitement_de_signal)
 
