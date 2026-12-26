@@ -45,7 +45,7 @@ Un robot à quatre roues, conduit au joystick ou capable de suivre seul une lign
 
 <img src="images/robot_bob_carte.jpg" alt="Test des afficheurs sur la carte DE1-SoC" width="420">
 
-### [Analyse et filtrage d'un signal réel sous MATLAB](https://github.com/Imane-Khalloufi/Traitement_de_signal)
+### [Analyse et filtrage d'un signal sous MATLAB](https://github.com/Imane-Khalloufi/Traitement_de_signal)
 
 Recherche des fréquences principales d'un ventilateur, puis filtre numérique qui atténue sa raie à 50 Hz de 67 dB. Réalisé en binôme.
 
