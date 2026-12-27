@@ -11,9 +11,15 @@ J'aime suivre un projet du calcul jusqu'à la mesure : simuler, programmer, puis
 
 ## Mes graphes en Python
 
-### [Machine learning avec NumPy](https://github.com/Imane-Khalloufi/machine-learning-calibration) (projet personnel, en cours)
+### [Physique ou réseau de neurones ?](https://github.com/Imane-Khalloufi/machine-learning-calibration) (projet personnel)
 
-J'apprends à prévoir le décalage de phase d'une antenne à partir de sa température, sur des mesures simulées.
+J'ai codé un réseau de neurones avec NumPy, puis avec scikit-learn et PyTorch, pour retrouver l'erreur de phase entre deux antennes. Je l'ai ensuite comparé à la formule physique, sur des mesures simulées.
+
+[<img src="images/ml_materiel_imparfait.png" alt="Erreur de la formule, de la formule ajustée et du réseau de neurones selon les défauts du matériel" width="760">](https://github.com/Imane-Khalloufi/machine-learning-calibration)
+
+Quand le matériel est presque parfait, un calcul classique suffit. Quand le détecteur sature fort, un défaut que la formule ne prévoit pas, le réseau de neurones se trompe le moins : 3,7° contre 6,7°.
+
+**Choisir un bon modèle** : la première étape du projet, sur une seule antenne qui chauffe.
 
 [<img src="images/ml_surapprentissage.png" alt="Erreur selon le degré du polynôme, et courbes obtenues" width="760">](https://github.com/Imane-Khalloufi/machine-learning-calibration)
 
@@ -29,7 +35,7 @@ J'apprends à prévoir le décalage de phase d'une antenne à partir de sa temp�
 - **Radiofréquences** : stage de recherche chez ANYFIELDS et au laboratoire LAPLACE (06/2026 - 07/2026). J'ai simulé un polariseur sous Ansys HFSS, fabriqué un prototype, puis traité les mesures en Python : réjection d'au moins 13 dB, soit un facteur 20 en puissance.
 - **Systèmes embarqués** : robot programmé en C sur processeur Nios II, en binôme. En cours : contrôle d'accès par badge RFID sur microcontrôleur PIC18, en C, et mesure de fréquence pour un capteur optique sur FPGA Artix-7, en équipe.
 - **Électronique analogique** : transmission d'un son par infrarouge, en binôme, du dimensionnement sous PSpice à la carte soudée et mesurée à l'oscilloscope.
-- **Projet personnel** : réseau de 16 antennes à 2,45 GHz et calibration par intelligence artificielle, en binôme (en cours). Mes premiers modèles de machine learning sont en haut de cette page.
+- **Projet personnel** : réseau de 16 antennes à 2,45 GHz à faisceau orientable, simulé sous Ansys HFSS, en binôme (en cours). Mon projet de machine learning est en haut de cette page.
 
 ## Projets à découvrir ici
 
@@ -63,7 +69,7 @@ Recherche des fréquences principales d'un ventilateur, puis filtre numérique q
 
 | Domaine | Outils |
 |---|---|
-| Programmation | C, C++, Python, MATLAB, VHDL, Bash, Git |
+| Programmation | C, C++, Python (NumPy, scikit-learn, PyTorch), MATLAB, VHDL, Bash, Git |
 | Conception et simulation | PSpice, Ansys HFSS, ADS, Simulink, Vivado, SolidWorks |
 | Mesure et prototypage | Oscilloscope, Arduino, soudure, câblage sur maquette |
 
